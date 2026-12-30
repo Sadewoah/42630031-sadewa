@@ -73,15 +73,18 @@ func bacaSuhu(reader *bufio.Reader) (float64, error) {
 
 // tampilkanHasil mencetak seluruh hasil konversi dalam bentuk tabel.
 func tampilkanHasil(celsius float64) {
-	fmt.Println("\n+-------------------------------------+")
+	garis := "+-------------------------------------+"
+
+	fmt.Println()
+	fmt.Println(garis)
 	fmt.Println("|           HASIL KONVERSI            |")
-	fmt.Println("+-------------------------------------+")
-	fmt.Printf("| Celsius     : %18.2f C |\n", celsius)
-	fmt.Printf("| Fahrenheit  : %18.2f F |\n", celsiusKeFahrenheit(celsius))
-	fmt.Printf("| Kelvin      : %18.2f K |\n", celsiusKeKelvin(celsius))
-	fmt.Printf("| Reaumur     : %18.2f R |\n", celsiusKeReaumur(celsius))
-	fmt.Printf("| Rankine     : %18.2f Ra|\n", celsiusKeRankine(celsius))
-	fmt.Println("+-------------------------------------+")
+	fmt.Println(garis)
+	fmt.Printf("| %-11s: %19.2f %-2s |\n", "Celsius", celsius, "C")
+	fmt.Printf("| %-11s: %19.2f %-2s |\n", "Fahrenheit", celsiusKeFahrenheit(celsius), "F")
+	fmt.Printf("| %-11s: %19.2f %-2s |\n", "Kelvin", celsiusKeKelvin(celsius), "K")
+	fmt.Printf("| %-11s: %19.2f %-2s |\n", "Reaumur", celsiusKeReaumur(celsius), "R")
+	fmt.Printf("| %-11s: %19.2f %-2s |\n", "Rankine", celsiusKeRankine(celsius), "Ra")
+	fmt.Println(garis)
 	fmt.Printf("Wujud air pada suhu ini: %s\n", wujudAir(celsius))
 }
 
