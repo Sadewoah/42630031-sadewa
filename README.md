@@ -68,13 +68,19 @@ go version
 ### 3. Jalankan program
 
 ```bash
-go run main.go
+go run ./pertemuan-9
+```
+
+Atau dengan menyebut file-nya langsung:
+
+```bash
+go run pertemuan-9/main.go
 ```
 
 ### 4. (Opsional) Build menjadi file executable
 
 ```bash
-go build -o konversi-suhu.exe main.go
+go build -o konversi-suhu.exe ./pertemuan-9
 ./konversi-suhu.exe
 ```
 
@@ -137,14 +143,15 @@ Terima kasih telah menggunakan program ini.
 
 ```
 s-golang/
-├── main.go           # Program utama konversi suhu
-├── go.mod            # Definisi module Go
-├── .gitignore        # Daftar file yang diabaikan Git
-├── README.md         # Dokumentasi project
-├── Pertemuan-5/      # Latihan praktikum pertemuan 5
-├── pertemuan-7/      # Latihan praktikum pertemuan 7
-├── pertemuan-10/     # Latihan praktikum pertemuan 10
-└── pertemuan-12/     # Latihan praktikum pertemuan 12
+├── go.mod                 # Definisi module Go
+├── .gitignore             # Daftar file yang diabaikan Git
+├── README.md              # Dokumentasi project
+├── pertemuan-9/
+│   └── main.go            # Program utama konversi suhu (tugas pertemuan 9)
+├── Pertemuan-5/           # Latihan praktikum pertemuan 5
+├── pertemuan-7/           # Latihan praktikum pertemuan 7
+├── pertemuan-10/          # Latihan praktikum pertemuan 10
+└── pertemuan-12/          # Latihan praktikum pertemuan 12
 ```
 
 ---
