@@ -55,8 +55,8 @@ menjalankan `go mod tidy` atau mengunduh package tambahan.
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/Sadewoah/<nama-repository>.git
-cd <nama-repository>
+git clone https://github.com/Sadewoah/42630031-sadewa.git
+cd 42630031-sadewa
 ```
 
 ### 2. Pastikan Go sudah terpasang
