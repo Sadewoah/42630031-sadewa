@@ -1,0 +1,28 @@
+# File hasil kompilasi Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# File log
+*.log
+
+# File environment / konfigurasi rahasia
+.env
+.env.*
+
+# Folder dependency & build
+/bin/
+/vendor/
+
+# File sistem operasi
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Folder editor / IDE
+.vscode/
+.idea/
