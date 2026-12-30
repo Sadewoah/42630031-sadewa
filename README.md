@@ -153,7 +153,7 @@ s-golang/
 
 | | |
 |---|---|
-| **Nama** | Sadewa |
+| **Nama** | Sadewa Bharaka Mahaputra |
 | **NIM** | 42630031 |
 | **Mata Kuliah** | Praktikum Algoritma dan Pemrograman |
 | **Tugas** | Pengelolaan Project Go dengan Git dan GitHub |
